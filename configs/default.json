@@ -1,0 +1,15 @@
+{
+  "ocr": {
+    "psm": 6,
+    "min_confidence": 20
+  },
+  "retrieval": {
+    "top_k": 5
+  },
+  "agent": {
+    "abstain_threshold": 0.1
+  },
+  "synthetic_benchmark": {
+    "documents": 20
+  }
+}

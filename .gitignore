@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+data/
+experiments/*.csv
+experiments/*.json
+!experiments/synthetic_benchmark_summary.json
+.DS_Store
