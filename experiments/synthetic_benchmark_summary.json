@@ -1,0 +1,14 @@
+{
+  "questions": 160,
+  "exact_match": 0.98125,
+  "anls": 0.9981249999999999,
+  "abstention_rate": 0.125,
+  "tool_route_accuracy": 1.0,
+  "benchmark_type": "controlled synthetic document-image benchmark",
+  "documents": 20,
+  "questions_per_document": 8,
+  "ocr_engine": "Tesseract",
+  "exact_match_failures": 3,
+  "observed_failure_note": "All three exact-match misses were OCR character confusions in the surname 'Iyer' -> 'lyer'; ANLS gave 0.9 for those answers.",
+  "scope_note": "These figures validate the generated-invoice OCR/tool-routing pipeline. They are not DocVQA benchmark results."
+}
